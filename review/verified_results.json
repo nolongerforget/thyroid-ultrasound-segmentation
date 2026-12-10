@@ -1,0 +1,199 @@
+{
+  "status": "passed",
+  "uploaded_zip_sha256": "42b9ea28b9e5e27e8814aa4e23daf8d9fce2fde56af915780988c50b0c1dc48e",
+  "run_name": "thyroid_results_full_f884972f310f9bea",
+  "counts": {
+    "train": 2303,
+    "val": 576,
+    "test": 614
+  },
+  "masks_recomputed": 1842,
+  "source_hashes_match": true,
+  "all_image_and_mask_hashes_match": true,
+  "official_fold_0_verified": true,
+  "no_cross_split_identical_image_bytes": true,
+  "metrics_tolerance": 1e-12,
+  "summaries": {
+    "unet_bce": {
+      "experiment": "unet_bce",
+      "checkpoint_epoch": 33,
+      "mean_dice": 0.7851511218170266,
+      "mean_iou": 0.690691970079669,
+      "dice_95ci": [
+        0.7670150386195633,
+        0.8028423394109478
+      ],
+      "forward_ms_batch1": 5.8218305333260405,
+      "evaluated_images": 614,
+      "metric_grid": "native image/mask resolution",
+      "threshold": 0.5,
+      "evaluation_split": "official test",
+      "parameters": 1944049,
+      "name": "unet_bce",
+      "attention": false,
+      "loss": "bce",
+      "epochs_completed": 35,
+      "best_val_dice": 0.7581021877388177,
+      "training_and_validation_seconds": 1370.819645467001,
+      "dice_median": 0.8700262583467596,
+      "dice_below_0_5": 62,
+      "dice_above_0_9": 229,
+      "training_minutes": 22.846994091116684
+    },
+    "unet_bce_dice": {
+      "experiment": "unet_bce_dice",
+      "checkpoint_epoch": 35,
+      "mean_dice": 0.8016651172511494,
+      "mean_iou": 0.7126642812467563,
+      "dice_95ci": [
+        0.7839534637509507,
+        0.8189082488896159
+      ],
+      "forward_ms_batch1": 5.7707395000155275,
+      "evaluated_images": 614,
+      "metric_grid": "native image/mask resolution",
+      "threshold": 0.5,
+      "evaluation_split": "official test",
+      "parameters": 1944049,
+      "name": "unet_bce_dice",
+      "attention": false,
+      "loss": "bce_dice",
+      "epochs_completed": 35,
+      "best_val_dice": 0.7766606126865541,
+      "training_and_validation_seconds": 1377.6746937169996,
+      "dice_median": 0.8923479748205029,
+      "dice_below_0_5": 63,
+      "dice_above_0_9": 289,
+      "training_minutes": 22.961244895283325
+    },
+    "attention_unet_bce_dice": {
+      "experiment": "attention_unet_bce_dice",
+      "checkpoint_epoch": 35,
+      "mean_dice": 0.8057313944993281,
+      "mean_iou": 0.7163171379771155,
+      "dice_95ci": [
+        0.7886149089391649,
+        0.8223755987006743
+      ],
+      "forward_ms_batch1": 6.276053400021435,
+      "evaluated_images": 614,
+      "metric_grid": "native image/mask resolution",
+      "threshold": 0.5,
+      "evaluation_split": "official test",
+      "parameters": 1966173,
+      "name": "attention_unet_bce_dice",
+      "attention": true,
+      "loss": "bce_dice",
+      "epochs_completed": 35,
+      "best_val_dice": 0.7681512208188285,
+      "training_and_validation_seconds": 1562.8265700400007,
+      "dice_median": 0.8903510765810604,
+      "dice_below_0_5": 55,
+      "dice_above_0_9": 287,
+      "training_minutes": 26.04710950066668
+    }
+  },
+  "comparisons": [
+    {
+      "comparison": "unet_bce_dice minus unet_bce",
+      "mean_dice_difference": 0.01651399543412282,
+      "paired_95ci": [
+        0.003955061151486313,
+        0.028764647979367924
+      ],
+      "improved": 347,
+      "worsened": 259,
+      "unchanged": 8
+    },
+    {
+      "comparison": "attention_unet_bce_dice minus unet_bce_dice",
+      "mean_dice_difference": 0.004066277248178766,
+      "paired_95ci": [
+        -0.00571624936326531,
+        0.013814716047851682
+      ],
+      "improved": 303,
+      "worsened": 300,
+      "unchanged": 11
+    }
+  ],
+  "size_groups_exploratory": [
+    {
+      "group": "area_lt_5pct",
+      "n": 248,
+      "unet_bce": 0.7003295145137794,
+      "unet_bce_dice": 0.7455667371104624,
+      "attention_unet_bce_dice": 0.7476603915058413
+    },
+    {
+      "group": "area_5_to_20pct",
+      "n": 232,
+      "unet_bce": 0.8143316201907758,
+      "unet_bce_dice": 0.8199199745633702,
+      "attention_unet_bce_dice": 0.8235246843003843
+    },
+    {
+      "group": "area_ge_20pct",
+      "n": 134,
+      "unet_bce": 0.8916129351640077,
+      "unet_bce_dice": 0.873883560373949,
+      "attention_unet_bce_dice": 0.882399793816789
+    }
+  ],
+  "cases": [
+    {
+      "selection": "first test ID",
+      "id": "test-image/0000.jpg",
+      "foreground_fraction": 0.03369367882488859,
+      "unet_bce": 0.9042224510825924,
+      "unet_bce_dice": 0.947041984733456,
+      "attention_unet_bce_dice": 0.9128999492139043
+    },
+    {
+      "selection": "median attention Dice",
+      "id": "test-image/0537.jpg",
+      "foreground_fraction": 0.05634758264240336,
+      "unet_bce": 0.847463546669661,
+      "unet_bce_dice": 0.9149584487538552,
+      "attention_unet_bce_dice": 0.8905690019152115
+    },
+    {
+      "selection": "minimum attention Dice",
+      "id": "test-image/0392.jpg",
+      "foreground_fraction": 0.013098607494622438,
+      "unet_bce": 9.478672985692144e-12,
+      "unet_bce_dice": 0.009884014123348852,
+      "attention_unet_bce_dice": 3.53381864441468e-12
+    }
+  ],
+  "total_training_minutes": 71.85534848706669,
+  "environment": {
+    "torch": "2.11.0+cu130",
+    "numpy": "2.1.3",
+    "python": "3.13.16",
+    "platform": "Linux-6.18.55+-x86_64-with-glibc2.39",
+    "device": "cuda",
+    "gpu": "Tesla T4",
+    "cuda": "13.0",
+    "gpu_count": 2,
+    "used_gpu_count": 1,
+    "actual_split_counts": {
+      "train": 2303,
+      "val": 576,
+      "test": 614
+    },
+    "note": "Single GPU; seed controls software RNGs, but exact cross-platform determinism is not guaranteed."
+  },
+  "config": {
+    "mode": "full",
+    "seed": 2026,
+    "image_size": 256,
+    "base_channels": 16,
+    "batch_size": 8,
+    "epochs": 35,
+    "patience": 8,
+    "learning_rate": 0.001,
+    "workers": 2,
+    "device": "cuda"
+  }
+}

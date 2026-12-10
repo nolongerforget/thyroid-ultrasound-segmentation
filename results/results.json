@@ -1,0 +1,73 @@
+{
+  "mode": "full",
+  "summary": [
+    {
+      "experiment": "unet_bce",
+      "checkpoint_epoch": 33,
+      "mean_dice": 0.7851511218170266,
+      "mean_iou": 0.690691970079669,
+      "dice_95ci": [
+        0.7670150386195633,
+        0.8028423394109478
+      ],
+      "forward_ms_batch1": 5.8218305333260405,
+      "evaluated_images": 614,
+      "metric_grid": "native image/mask resolution",
+      "threshold": 0.5,
+      "evaluation_split": "official test",
+      "parameters": 1944049
+    },
+    {
+      "experiment": "unet_bce_dice",
+      "checkpoint_epoch": 35,
+      "mean_dice": 0.8016651172511494,
+      "mean_iou": 0.7126642812467563,
+      "dice_95ci": [
+        0.7839534637509507,
+        0.8189082488896159
+      ],
+      "forward_ms_batch1": 5.7707395000155275,
+      "evaluated_images": 614,
+      "metric_grid": "native image/mask resolution",
+      "threshold": 0.5,
+      "evaluation_split": "official test",
+      "parameters": 1944049
+    },
+    {
+      "experiment": "attention_unet_bce_dice",
+      "checkpoint_epoch": 35,
+      "mean_dice": 0.8057313944993281,
+      "mean_iou": 0.7163171379771155,
+      "dice_95ci": [
+        0.7886149089391649,
+        0.8223755987006743
+      ],
+      "forward_ms_batch1": 6.276053400021435,
+      "evaluated_images": 614,
+      "metric_grid": "native image/mask resolution",
+      "threshold": 0.5,
+      "evaluation_split": "official test",
+      "parameters": 1966173
+    }
+  ],
+  "paired_comparisons": [
+    {
+      "comparison": "unet_bce_dice minus unet_bce",
+      "mean_dice_difference": 0.01651399543412282,
+      "paired_95ci": [
+        0.003955061151486313,
+        0.028764647979367924
+      ]
+    },
+    {
+      "comparison": "attention_unet_bce_dice minus unet_bce_dice",
+      "mean_dice_difference": 0.004066277248178766,
+      "paired_95ci": [
+        -0.00571624936326531,
+        0.013814716047851682
+      ]
+    }
+  ],
+  "bootstrap": "2000 image-level resamples; no correction for multiple comparisons.",
+  "limitations": "One training seed. Image-level intervals exclude training randomness and patient clustering. Patient IDs unavailable."
+}

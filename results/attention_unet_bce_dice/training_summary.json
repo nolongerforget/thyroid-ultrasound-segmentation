@@ -1,0 +1,9 @@
+{
+  "name": "attention_unet_bce_dice",
+  "attention": true,
+  "loss": "bce_dice",
+  "parameters": 1966173,
+  "epochs_completed": 35,
+  "best_val_dice": 0.7681512208188285,
+  "training_and_validation_seconds": 1562.8265700400007
+}

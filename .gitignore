@@ -1,0 +1,22 @@
+# Local credentials and Python caches
+.env
+.env.*
+*.env
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.DS_Store
+.ipynb_checkpoints/
+# Regenerable data and large run artifacts
+data/
+thyroid_data/
+archives/
+thyroid_results_*/
+predictions/
+*.pt
+*.pth
+*.ckpt
+*.zip
+*.rar
+*.partial

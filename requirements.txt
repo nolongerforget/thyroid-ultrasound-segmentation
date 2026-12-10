@@ -1,0 +1,5 @@
+# Kaggle normally provides these packages; exact recorded versions are in results/environment.json.
+torch>=2.2
+numpy>=1.25
+Pillow>=10
+matplotlib>=3.7

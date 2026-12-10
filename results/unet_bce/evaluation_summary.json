@@ -1,0 +1,16 @@
+{
+  "experiment": "unet_bce",
+  "checkpoint_epoch": 33,
+  "mean_dice": 0.7851511218170266,
+  "mean_iou": 0.690691970079669,
+  "dice_95ci": [
+    0.7670150386195633,
+    0.8028423394109478
+  ],
+  "forward_ms_batch1": 5.8218305333260405,
+  "evaluated_images": 614,
+  "metric_grid": "native image/mask resolution",
+  "threshold": 0.5,
+  "evaluation_split": "official test",
+  "parameters": 1944049
+}

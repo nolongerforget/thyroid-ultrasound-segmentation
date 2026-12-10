@@ -1,0 +1,8 @@
+{
+  "repository": "https://github.com/haifangong/TRFE-Net-for-thyroid-nodule-segmentation",
+  "files": {
+    "model/unet.py": "035191643c4f31abd6a33d8ac879aa83cbc4ae9c",
+    "LICENSE": "452bf21bb91e16ce8788be4ff7ec1f058a0ba834",
+    "picture/tn3k-trainval-fold0.json": "56d015a0d9673ac420bd46aa6d6a3391f381fb14"
+  }
+}

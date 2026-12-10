@@ -1,0 +1,14 @@
+{
+  "counts": {
+    "train": 2303,
+    "val": 576,
+    "test": 614
+  },
+  "split": "Authors fold 0, indexing numerically sorted trainval filenames; untouched official test.",
+  "patient_disjointness": "Not established: the distributed fold JSON does not include patient IDs.",
+  "duplicate_check": "No identical compressed image bytes across train/val/test. Near-duplicates not ruled out.",
+  "mask_binarization": "JPEG masks >127; 0/1 masks >0.",
+  "train_input": "RGB / 255, resized to square with bilinear interpolation; masks nearest neighbor.",
+  "validation_metric_grid": "resized input grid",
+  "test_metric_grid": "native mask resolution"
+}

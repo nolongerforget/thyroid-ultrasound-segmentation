@@ -1,0 +1,20 @@
+[
+  {
+    "experiment": "unet_bce",
+    "checkpoint_load": "passed",
+    "epoch": 33,
+    "parameters": 1944049
+  },
+  {
+    "experiment": "unet_bce_dice",
+    "checkpoint_load": "passed",
+    "epoch": 35,
+    "parameters": 1944049
+  },
+  {
+    "experiment": "attention_unet_bce_dice",
+    "checkpoint_load": "passed",
+    "epoch": 35,
+    "parameters": 1966173
+  }
+]

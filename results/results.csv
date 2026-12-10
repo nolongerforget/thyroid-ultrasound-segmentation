@@ -1,0 +1,4 @@
+experiment,checkpoint_epoch,mean_dice,mean_iou,dice_95ci,forward_ms_batch1,evaluated_images,metric_grid,threshold,evaluation_split,parameters
+unet_bce,33,0.7851511218170266,0.690691970079669,"[0.7670150386195633, 0.8028423394109478]",5.8218305333260405,614,native image/mask resolution,0.5,official test,1944049
+unet_bce_dice,35,0.8016651172511494,0.7126642812467563,"[0.7839534637509507, 0.8189082488896159]",5.7707395000155275,614,native image/mask resolution,0.5,official test,1944049
+attention_unet_bce_dice,35,0.8057313944993281,0.7163171379771155,"[0.7886149089391649, 0.8223755987006743]",6.276053400021435,614,native image/mask resolution,0.5,official test,1966173

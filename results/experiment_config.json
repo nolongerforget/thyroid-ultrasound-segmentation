@@ -1,0 +1,20 @@
+{
+  "config": {
+    "mode": "full",
+    "seed": 2026,
+    "image_size": 256,
+    "base_channels": 16,
+    "batch_size": 8,
+    "epochs": 35,
+    "patience": 8,
+    "learning_rate": 0.001,
+    "workers": 2,
+    "device": "cuda"
+  },
+  "source_sha256": {
+    "models.py": "cb88d26a72f69a74bd901db031743d0b529c647b6c99e69161892538df2e8355",
+    "data.py": "a31fded965c81fadb8c29282429c3fa5c24ad10560675ae5a204032e4ae11230",
+    "train.py": "e37bef138d3e5efd5db5d3ef28448ca276d890a5e582870189b434b699ef6252",
+    "evaluate.py": "526b6c05ccff646b87c8884b0154b2f419fb22e213536805edb53a587718460d"
+  }
+}

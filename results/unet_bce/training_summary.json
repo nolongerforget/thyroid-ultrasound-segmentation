@@ -1,0 +1,9 @@
+{
+  "name": "unet_bce",
+  "attention": false,
+  "loss": "bce",
+  "parameters": 1944049,
+  "epochs_completed": 35,
+  "best_val_dice": 0.7581021877388177,
+  "training_and_validation_seconds": 1370.819645467001
+}

@@ -1,0 +1,62 @@
+[
+  {
+    "name": "test-image.part1.rar",
+    "url": "https://raw.githubusercontent.com/haifangong/TRFE-Net-for-thyroid-nodule-segmentation/main/picture/test-image.part1.rar",
+    "bytes": 25690112,
+    "git_sha1": "eadee09f6172cd1c73fe3d981101e60e51c551a1"
+  },
+  {
+    "name": "test-image.part2.rar",
+    "url": "https://raw.githubusercontent.com/haifangong/TRFE-Net-for-thyroid-nodule-segmentation/main/picture/test-image.part2.rar",
+    "bytes": 11191497,
+    "git_sha1": "18ed558ed716a39ea0d3fdc9b76ba3d8f41d3ef7"
+  },
+  {
+    "name": "test-mask.rar",
+    "url": "https://raw.githubusercontent.com/haifangong/TRFE-Net-for-thyroid-nodule-segmentation/main/picture/test-mask.rar",
+    "bytes": 3065228,
+    "git_sha1": "d707b1a9b59dd43e8a041a7ee3aec046912f215f"
+  },
+  {
+    "name": "trainval-image.part1.rar",
+    "url": "https://raw.githubusercontent.com/haifangong/TRFE-Net-for-thyroid-nodule-segmentation/main/picture/trainval-image.part1.rar",
+    "bytes": 25690112,
+    "git_sha1": "71eec08c49b8b4bd303b5d7f0274bc58449cf82e"
+  },
+  {
+    "name": "trainval-image.part2.rar",
+    "url": "https://raw.githubusercontent.com/haifangong/TRFE-Net-for-thyroid-nodule-segmentation/main/picture/trainval-image.part2.rar",
+    "bytes": 25690112,
+    "git_sha1": "83ba669061b7214bc4193f488bc0a1bf078d7c8f"
+  },
+  {
+    "name": "trainval-image.part3.rar",
+    "url": "https://raw.githubusercontent.com/haifangong/TRFE-Net-for-thyroid-nodule-segmentation/main/picture/trainval-image.part3.rar",
+    "bytes": 25690112,
+    "git_sha1": "73e2a1792c2f6ac78c9ebab555a63b6fc527b4a0"
+  },
+  {
+    "name": "trainval-image.part4.rar",
+    "url": "https://raw.githubusercontent.com/haifangong/TRFE-Net-for-thyroid-nodule-segmentation/main/picture/trainval-image.part4.rar",
+    "bytes": 25690112,
+    "git_sha1": "e4004afa43dd6654fc91fac82bfad7319fae60e6"
+  },
+  {
+    "name": "trainval-image.part5.rar",
+    "url": "https://raw.githubusercontent.com/haifangong/TRFE-Net-for-thyroid-nodule-segmentation/main/picture/trainval-image.part5.rar",
+    "bytes": 25690112,
+    "git_sha1": "a63f236438daa0d2ceea1dd715755a80675abd56"
+  },
+  {
+    "name": "trainval-image.part6.rar",
+    "url": "https://raw.githubusercontent.com/haifangong/TRFE-Net-for-thyroid-nodule-segmentation/main/picture/trainval-image.part6.rar",
+    "bytes": 3469139,
+    "git_sha1": "cd33700c114b4b3d7b14cdee44bd8ac7e0a8bdcc"
+  },
+  {
+    "name": "trainval-mask.rar",
+    "url": "https://raw.githubusercontent.com/haifangong/TRFE-Net-for-thyroid-nodule-segmentation/main/picture/trainval-mask.rar",
+    "bytes": 12556270,
+    "git_sha1": "930d36b5484c2f5833b2a82d1f0765fcb5033353"
+  }
+]
